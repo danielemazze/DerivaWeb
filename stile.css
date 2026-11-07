@@ -4,11 +4,11 @@
 a{color:inherit}img{max-width:100%;display:block}
 .wrap{width:min(1100px,100% - 32px);margin:0 auto}
 .top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px;background:rgba(7,21,33,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.brand{font:700 26px "Cormorant Garamond",serif;color:var(--gold);text-decoration:none;letter-spacing:.02em}
+.brand{display:flex;align-items:center}.brand img{height:34px;width:auto;display:block}.hero .wrap{text-align:center}.hero h1.logo{margin:0 auto 18px}.hero h1.logo img{width:min(100%,860px);height:auto;display:block;margin:0 auto;filter:drop-shadow(0 16px 36px rgba(0,0,0,.6))}.hero .lead{margin-left:auto;margin-right:auto}.hero .cta{justify-content:center}
 .top nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.top nav a{text-decoration:none;color:var(--mist);font-size:15px}.top nav a:hover{color:var(--foam)}
 .btn{display:inline-block;padding:12px 22px;border-radius:10px;background:linear-gradient(180deg,#ecd099,#c39448);color:#21170c!important;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:16px}
 .btn:hover{filter:brightness(1.08)}.btn.ghost{background:rgba(255,255,255,.08);color:var(--foam)!important;border:1px solid rgba(255,255,255,.25)}.btn.sm{padding:7px 14px;font-size:14px}
-.hero{min-height:82vh;display:flex;align-items:flex-end;background-size:cover;background-position:center;padding:120px 0 70px}
+.hero{min-height:82vh;display:flex;align-items:center;background-size:cover;background-position:center;padding:120px 0 70px}
 .kicker{color:var(--gold2);letter-spacing:.12em;text-transform:uppercase;font-size:13px;margin:0}
 .hero h1{font:700 clamp(64px,12vw,128px)/1 "Cormorant Garamond",serif;color:var(--gold);margin:6px 0 10px}
 .lead{font-size:clamp(17px,2.2vw,21px);max-width:620px;margin:0 0 22px}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px}
